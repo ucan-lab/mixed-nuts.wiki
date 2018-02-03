@@ -10,3 +10,21 @@ masterブランチにプッシュされたタイミングで自動的に最新�
 ## 手順
 
 https://app.netlify.com/account/sites
+
+<img width="1222" alt="2018-02-03 13 32 44" src="https://user-images.githubusercontent.com/35098175/35763191-ffe9d0f0-08e9-11e8-9c61-6c9fd75514ac.png">
+
+`New site from Git` から選択
+
+<img width="1221" alt="2018-02-03 13 33 02" src="https://user-images.githubusercontent.com/35098175/35763192-0011de2e-08ea-11e8-89c8-a9b3c124e375.png">
+
+連携しているGitサービスを選択する。今回はGitHubを選択。
+
+<img width="723" alt="2018-02-03 13 34 38" src="https://user-images.githubusercontent.com/35098175/35763193-003bd0e4-08ea-11e8-8722-126d48a24027.png">
+
+デプロイしたいリポジトリ、ブランチを選択する。
+ビルドコマンド： `npm run production`
+公開ディレクトリ： `public/`
+
+`Deploy site` ボタンを押下する。
+
+<img width="1232" alt="2018-02-03 13 36 32" src="https://user-images.githubusercontent.com/35098175/35763194-007929ee-08ea-11e8-8e33-7076c9ec4d2f.png">
