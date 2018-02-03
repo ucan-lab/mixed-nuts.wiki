@@ -28,3 +28,7 @@ https://app.netlify.com/account/sites
 `Deploy site` ボタンを押下する。
 
 <img width="1232" alt="2018-02-03 13 36 32" src="https://user-images.githubusercontent.com/35098175/35763194-007929ee-08ea-11e8-8e33-7076c9ec4d2f.png">
+
+`Site deploy in progress` のデプロイ中のメッセージが消えるまでしばらく待つ。
+
+<img width="909" alt="2018-02-03 14 09 36" src="https://user-images.githubusercontent.com/35098175/35763279-1272dc38-08ec-11e8-8ba7-1cbbbe0fb187.png">
