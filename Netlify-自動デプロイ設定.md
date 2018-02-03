@@ -10,4 +10,3 @@ masterブランチにプッシュされたタイミングで自動的に最新�
 ## 手順
 
 https://app.netlify.com/account/sites
-
