@@ -32,3 +32,8 @@ https://app.netlify.com/account/sites
 `Site deploy in progress` のデプロイ中のメッセージが消えるまでしばらく待つ。
 
 <img width="909" alt="2018-02-03 14 09 36" src="https://user-images.githubusercontent.com/35098175/35763279-1272dc38-08ec-11e8-8ba7-1cbbbe0fb187.png">
+
+URLが表示されたらデプロイ完了です。
+アクセスして問題なければ自動デプロイの設定は完了です。
+
+以降はmasterブランチにpushされるたびに自動デプロイされます。
