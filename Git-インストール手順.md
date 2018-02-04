@@ -22,7 +22,7 @@ https://git-scm.com/downloads
 $ brew install git
 ```
 
-## homebrewをインストールする
+### homebrewをインストールする
 
 そもそもhomebrewを入れてない場合はhomebrewをインストールしましょう。
 
