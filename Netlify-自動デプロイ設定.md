@@ -19,6 +19,10 @@ https://app.netlify.com/account/sites
 
 連携しているGitサービスを選択する。今回はGitHubを選択。
 
+![image 2018-02-07 21-27-21](https://user-images.githubusercontent.com/35098175/35917526-cf50906c-0c51-11e8-8595-d1ff52401df2.png)
+
+デプロイしたいリポジトリを選択する。今回は mixed-nuts を選択する。
+
 <img width="723" alt="2018-02-03 13 34 38" src="https://user-images.githubusercontent.com/35098175/35763193-003bd0e4-08ea-11e8-8722-126d48a24027.png">
 
 デプロイしたいリポジトリ、ブランチを選択する。
